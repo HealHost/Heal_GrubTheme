@@ -127,7 +127,7 @@ Las pruebas de rollback son pruebas de integración que modifican archivos reale
 - [x] Instalación, desinstalación y reinstalación en máquina virtual.
 - [x] Pruebas de recuperación ante fallos simulados.
 - [x] Pruebas de bloqueo y escrituras atómicas.
-- [ ] Validación en equipo físico con dual boot Fedora/Windows.
+- [x] Validación en equipo físico con dual boot Fedora/Windows.
 
 ## Autoría y recursos gráficos
 
